@@ -35,7 +35,7 @@
       "enabled": true,
       "videoUrl": "https://www.image2url.com/r2/default/videos/1796073362368-7b59b91b-9a00-41a7-9472-f16778ee141c.mp4",
       "message": "Editör sizin için çalışıyor!",
-      "skipAfterSeconds": 3,
+      "skipAfterSeconds": 7,
       "startTime": "18:00",
       "endTime": "00:00"
     }
