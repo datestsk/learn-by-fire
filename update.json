@@ -1,5 +1,5 @@
 {
-  "version": "v46",
-  "apkUrl": "https://github.com/datestsk/learn-by-fire/releases/download/v46/Learn-by-Fire.apk",
-  "notes": "v46: Kapak görseli korunarak titreşimsiz tam ekran yaklaşma ve ardından sayfa açılışı. Çıkışta ters sayfa çevrimi, kapak kapanması ve kitabın listedeki yerine dönüşü."
+  "version": "v47",
+  "apkUrl": "https://github.com/datestsk/learn-by-fire/releases/download/v47/Learn-by-Fire.apk",
+  "notes": "v47: Sıralı intro seçeneği, Türkçe/İngilizce arayüz seçimi, alt gezinme, güvenli ayar sürgüleri, seçilen kâğıtla kitap animasyonları ve B1 makale soruları."
 }
