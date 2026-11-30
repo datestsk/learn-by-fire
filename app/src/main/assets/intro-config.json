@@ -1,5 +1,5 @@
 {
-  "rotateOnLaunch": false,
+  "rotateOnLaunch": true,
   "timezone": "Europe/Istanbul",
   "offlineMessage": "Hazırsan birlikte öğrenelim.",
   "intros": [
