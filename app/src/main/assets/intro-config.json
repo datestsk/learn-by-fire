@@ -37,6 +37,24 @@
       "message": "Editör sizin için çalışıyor!",
       "skipAfterSeconds": 7,
       "startTime": "18:00",
+      "endTime": "20:00"
+    },
+    {
+      "id": "intro-5",
+      "enabled": true,
+      "videoUrl": "https://www.image2url.com/r2/default/videos/1796074433976-c842fc9e-9ad6-47a1-b296-275ad939c160.mp4",
+      "message": "Burayı istiyorsan çalış!",
+      "skipAfterSeconds": 3,
+      "startTime": "20:00",
+      "endTime": "22:00"
+    },
+    {
+      "id": "intro-6",
+      "enabled": true,
+      "videoUrl": "https://www.image2url.com/r2/default/videos/1796074703127-d9fa7606-81a8-4bb8-a9ea-aad4b51ca961.mp4",
+      "message": "Burda mı yaşamak istiyorsun? O zaman çalış!",
+      "skipAfterSeconds": 3,
+      "startTime": "22:00",
       "endTime": "00:00"
     }
   ]
